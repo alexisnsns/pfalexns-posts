@@ -1,5 +1,15 @@
 [
   {
+    "slug": "llms",
+    "title": "LLMs",
+    "created_at": "2026-09-28T13:10:28.952Z",
+    "tags": [
+      "computer"
+    ],
+    "private": false,
+    "excerpt": "### What do LLMs mean for the computer-boyz\n\n\nAfter one year of real agentic coding (inflection point was november 2025), it seems like LLMs mostly increase velocity of code. You can do a thousand ite..."
+  },
+  {
     "slug": "keeping-track-of-the-current-thing",
     "title": "Keeping track of The Current Thing",
     "created_at": "2026-09-24T15:48:45.849Z",
@@ -18,16 +28,6 @@
     ],
     "private": false,
     "excerpt": "I've been reading some news recently regarding the update on Counter-Strike (CS:GO) skins; to sum up the whole drama in very few words, the market price of those skins crashed following one executive ..."
-  },
-  {
-    "slug": "llms",
-    "title": "LLMs",
-    "created_at": "2026-09-28T13:10:28.952Z",
-    "tags": [
-      "computer"
-    ],
-    "excerpt": "LLMs\n\n### What they mean for the computer boy\n\n\nAfter one year of real agentic coding (inflection point was november 2025), it seems like LLMs mostly increase velocity of code. You can do a thousand i...",
-    "private": false
   },
   {
     "slug": "the-case-for-eth",
